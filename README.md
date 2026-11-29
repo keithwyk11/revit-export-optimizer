@@ -1,5 +1,7 @@
 # Revit Export Optimizer for AutoCAD
 
+![Revit Export Optimizer for AutoCAD](social-preview.png)
+
 An AutoLISP utility that audits and cleans DWG geometry so AutoCAD drawings are "Revit-Ready" before they are linked into Revit.
 
 ## The problem
